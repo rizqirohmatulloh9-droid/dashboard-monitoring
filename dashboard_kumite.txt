@@ -1,0 +1,4 @@
+@echo off
+cd /d "C:\Users\nikop\Downloads\dashboard"
+python dashboard_kumite.py
+pause
