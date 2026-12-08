@@ -19,7 +19,7 @@ A Python-based desktop application for managing karate kumite competitions.
 ![Match Violation](tampilan%20pelanggaran.png)
 
 ### Point & Senshu Settings
-![Point and Senshu](pengaturan%20point%20dan%20senshu.png)
+![Point and Senshu](pengaturan%20[oint%20dan%20sensu.png)
 
 ### Video Assistant Referee (VAR)
 ![VAR Feature](tampilan%20untuk%20var.png)
